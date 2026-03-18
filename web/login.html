@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AlphaCore Games • Login</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <div class="bg"></div>
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo"><img src="https://image2url.com/r2/default/images/1773790306579-b097018a-a8a1-484f-beec-bcea5ddc88cc.png" alt="logo"></div>
+        <div class="brand-text">
+          <div class="brand-title">AlphaCore Games</div>
+          <div class="brand-sub">Pixel Art • 2D • Indie</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="inicio.html" data-route="inicio">Início</a>
+        <a href="catalogo.html" data-route="catalogo">Catálogo</a>
+        <a href="biblioteca.html" data-route="biblioteca">Biblioteca</a>
+        <a href="perfil.html" data-route="perfil">Perfil</a>
+        <a href="login.html" data-route="login">Login</a>
+        <a href="admin.html" data-route="admin" id="adminLink" class="hidden">Admin</a>
+      </nav>
+
+      <div class="auth">
+        <div id="userPill" class="pill hidden"></div>
+        <button id="btnLogin" class="btn btn-primary">Entrar</button>
+        <button id="btnLogout" class="btn hidden">Sair</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="toast" class="toast hidden"></section>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Login</h2>
+          <div class="panel-sub">Admin: usuário <b>admin</b> | senha <b>1234</b>.</div>
+        </div>
+
+        <div class="row" style="margin-top:12px;">
+          <div class="panel-inner">
+            <h3 class="subhead">Entrar</h3>
+            <form id="loginForm" class="form">
+              <div class="field">
+                <label>Usuário</label>
+                <input id="loginUser" placeholder="admin ou seu usuário" required />
+              </div>
+              <div class="field">
+                <label>Senha</label>
+                <input id="loginPass" type="password" placeholder="1234 (admin) ou sua senha" required />
+              </div>
+              <button class="btn btn-primary" type="submit">Entrar</button>
+            </form>
+          </div>
+
+          <div class="panel-inner">
+            <h3 class="subhead">Cadastro</h3>
+            <form id="registerForm" class="form">
+              <div class="field">
+                <label>Usuário</label>
+                <input id="regUser" placeholder="ex: micro09" required />
+              </div>
+              <div class="field">
+                <label>Senha</label>
+                <input id="regPass" type="password" placeholder="mín. 4 caracteres" required />
+              </div>
+              <button class="btn" type="submit">Criar conta</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div>© <span id="year"></span> AlphaCore Games • Pixel Art &amp; 2D</div>
+    </footer>
+
+    <script type="module" src="assets/login.js"></script>
+  </body>
+</html>
+

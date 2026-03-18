@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AlphaCore Games • Perfil</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <div class="bg"></div>
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo"><img src="https://image2url.com/r2/default/images/1773790306579-b097018a-a8a1-484f-beec-bcea5ddc88cc.png" alt="logo"></div>
+        <div class="brand-text">
+          <div class="brand-title">AlphaCore Games</div>
+          <div class="brand-sub">Pixel Art • 2D • Indie</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="inicio.html" data-route="inicio">Início</a>
+        <a href="catalogo.html" data-route="catalogo">Catálogo</a>
+        <a href="biblioteca.html" data-route="biblioteca">Biblioteca</a>
+        <a href="perfil.html" data-route="perfil">Perfil</a>
+        <a href="login.html" data-route="login">Login</a>
+        <a href="admin.html" data-route="admin" id="adminLink" class="hidden">Admin</a>
+      </nav>
+
+      <div class="auth">
+        <div id="userPill" class="pill hidden"></div>
+        <button id="btnLogin" class="btn btn-primary">Entrar</button>
+        <button id="btnLogout" class="btn hidden">Sair</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="toast" class="toast hidden"></section>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Perfil</h2>
+          <div class="panel-sub">Informações do usuário, jogos e amizades.</div>
+        </div>
+        <div class="profile">
+          <div class="profile-card">
+            <div class="avatar">PG</div>
+            <div>
+              <div id="profileName" class="profile-name">—</div>
+              <div class="profile-meta">
+                <span id="profileGames">0</span> jogos • <span id="profileFriends">0</span> amizades
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Amizades</h2>
+          <div class="panel-sub">Envie solicitações e aceite para virar amigo.</div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label>Procurar usuários</label>
+            <input id="userSearch" type="text" placeholder="Digite um nome..." />
+          </div>
+          <div class="field">
+            <label>&nbsp;</label>
+            <button id="btnSearchUsers" class="btn">Buscar</button>
+          </div>
+        </div>
+
+        <div id="userResults" class="list"></div>
+
+        <div class="split">
+          <div>
+            <h3 class="subhead">Solicitações recebidas</h3>
+            <div id="incomingRequests" class="list"></div>
+          </div>
+          <div>
+            <h3 class="subhead">Solicitações enviadas</h3>
+            <div id="outgoingRequests" class="list"></div>
+          </div>
+        </div>
+
+        <h3 class="subhead">Amigos</h3>
+        <div id="friendsList" class="list"></div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div>© <span id="year"></span> AlphaCore Games • Pixel Art &amp; 2D</div>
+    </footer>
+
+    <script type="module" src="assets/perfil.js"></script>
+  </body>
+</html>
+
